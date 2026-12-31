@@ -1,0 +1,313 @@
+{
+ "ma": "ba-sau-may-quay",
+ "ngay": "TẬP 1",
+ "chuyen_muc": "XÓM NHIỀU CHUYỆN",
+ "giong": "Kim Thanh",
+ "nguon": [
+  {
+   "bao": "Chuyện vui tự đặt",
+   "url": ""
+  }
+ ],
+ "canh": [
+  {
+   "mau": "vui",
+   "loi": "Bà ngoại ơi, bà quét chỗ đó ba tiếng rồi đó.",
+   "giong": "Thục Đoan",
+   "cao": 1.32,
+   "am": [
+    [
+     "xnc-quet",
+     0.1
+    ],
+    [
+     "xnc-quet",
+     0.75
+    ],
+    [
+     "xnc-quet",
+     1.4
+    ],
+    [
+     "xnc-quet",
+     2.05
+    ]
+   ],
+   "nghi": 0.5,
+   "dan": [
+    {
+     "t": "5 GIỜ SÁNG",
+     "tai": 0,
+     "mau": "vang",
+     "co": 124,
+     "y": 15,
+     "xoay": -2
+    }
+   ]
+  },
+  {
+   "mau": "vui",
+   "loi": "Suỵt, ngoại đang bận quét!",
+   "giong": "Kim Thanh",
+   "cao": 0.88,
+   "am": [
+    [
+     "bung",
+     "Suỵt"
+    ],
+    [
+     "xnc-vut",
+     "bận quét",
+     0.95,
+     1.2
+    ]
+   ],
+   "nghi": 0.8
+  },
+  {
+   "mau": "vui",
+   "loi": "Dạ, chiều nay em về ở với anh luôn nha!",
+   "giong": "Adam",
+   "cao": 1.28,
+   "am": [
+    [
+     "dung",
+     "ở với anh"
+    ],
+    [
+     "xnc-tim",
+     "luôn nha",
+     0.75,
+     1.5
+    ],
+    [
+     "xnc-tim",
+     "luôn nha",
+     1.4,
+     1.6
+    ],
+    [
+     "xnc-tim",
+     "luôn nha",
+     2.0,
+     1.7
+    ],
+    [
+     "hoi-hop",
+     "luôn nha",
+     0.6,
+     0.3
+    ]
+   ],
+   "nghi": 2.3,
+   "dan": [
+    {
+     "t": "VỀ Ở VỚI ANH?!",
+     "tai": "ở với anh",
+     "mau": "do",
+     "co": 116,
+     "y": 15,
+     "den": 2.36
+    }
+   ]
+  },
+  {
+   "mau": "vui",
+   "loi": "Chỗ ngủ của em, anh lo xong hết rồi!",
+   "giong": "Adam",
+   "cao": 1.28,
+   "am": [
+    [
+     "xnc-vuon",
+     "Chỗ ngủ",
+     0,
+     1.3
+    ]
+   ],
+   "nghi": 1.0
+  },
+  {
+   "mau": "vui",
+   "loi": "Ủa, cái gì vậy trời?",
+   "giong": "Adam",
+   "cao": 1.28,
+   "am": [
+    [
+     "micro",
+     "Ủa",
+     -0.1,
+     0.35
+    ],
+    [
+     "xnc-tung",
+     "trời",
+     0.55,
+     1.5
+    ],
+    [
+     "xnc-vut",
+     "trời",
+     0.6,
+     1
+    ]
+   ],
+   "nghi": 1.0,
+   "dan": [
+    {
+     "t": "???",
+     "tai": "cái gì",
+     "mau": "trang",
+     "co": 150,
+     "y": 15
+    }
+   ]
+  },
+  {
+   "mau": "vui",
+   "loi": "Tui hổng có nhiều chuyện nha!",
+   "giong": "Kim Thanh",
+   "cao": 0.88,
+   "am": [
+    [
+     "boing",
+     0.05
+    ]
+   ],
+   "nghi": 0.3
+  },
+  {
+   "mau": "vui",
+   "loi": "Xạo quá, xạo quá trời!",
+   "giong": "Thái Sơn",
+   "cao": 1.75,
+   "am": [
+    [
+     "bung",
+     0.02
+    ],
+    [
+     "truot",
+     "trời",
+     0.9,
+     0.7
+    ],
+    [
+     "de-keu",
+     "trời",
+     0.5,
+     0.8
+    ]
+   ],
+   "nghi": 1.7,
+   "loc": "tremolo=f=22:d=0.35",
+   "dan": [
+    {
+     "t": "XẠO!",
+     "tai": "Xạo",
+     "mau": "do",
+     "co": 150,
+     "y": 15
+    }
+   ]
+  },
+  {
+   "mau": "vui",
+   "loi": "Nhưng mà chuyện này, phải nhiều!",
+   "giong": "Kim Thanh",
+   "cao": 0.88,
+   "am": [
+    [
+     "no-nho",
+     "phải nhiều"
+    ],
+    [
+     "xnc-vut",
+     "nhiều",
+     0.75,
+     1.6
+    ]
+   ],
+   "nghi": 1.4,
+   "dan": [
+    {
+     "t": "PHẢI NHIỀU!",
+     "tai": "phải nhiều",
+     "mau": "vang",
+     "co": 136,
+     "y": 15,
+     "xoay": -3
+    }
+   ]
+  },
+  {
+   "mau": "vui",
+   "loi": "Năm ơi Năm! Thằng Tí sắp rước vợ về!",
+   "giong": "Kim Thanh",
+   "cao": 0.88,
+   "am": [
+    [
+     "coi-bao",
+     0.05,
+     0,
+     0.45
+    ]
+   ],
+   "nghi": 0.3,
+   "dan": [
+    {
+     "t": "NĂM ƠI NĂMMM!",
+     "tai": 0,
+     "mau": "vang",
+     "co": 124,
+     "y": 15,
+     "xoay": -3
+    }
+   ]
+  },
+  {
+   "mau": "vui",
+   "loi": "Con biết em đó là ai nè. Mà có ai hỏi con đâu.",
+   "giong": "Thục Đoan",
+   "cao": 1.32,
+   "am": [
+    [
+     "de-keu",
+     "đâu",
+     0.3,
+     0.9
+    ]
+   ],
+   "nghi": 1.2
+  },
+  {
+   "mau": "vui",
+   "loi": "Đố bà con, em đó là ai? Bình luận đi, tập sau con nói!",
+   "giong": "Thục Đoan",
+   "cao": 1.32,
+   "am": [
+    [
+     "trong-xiec",
+     "con nói",
+     0.4,
+     0.8
+    ]
+   ],
+   "nghi": 0.5,
+   "dan": [
+    {
+     "t": "EM ĐÓ LÀ AI?",
+     "tai": "em đó",
+     "mau": "vang",
+     "co": 130,
+     "y": 15
+    }
+   ]
+  },
+  {
+   "mau": "ket",
+   "loi": "Ấn theo dõi kênh, coi tiếp chuyện vui nha!",
+   "giong": "Thục Đoan",
+   "cao": 1.32
+  }
+ ]
+}
