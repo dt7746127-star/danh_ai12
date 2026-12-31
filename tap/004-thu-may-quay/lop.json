@@ -1,0 +1,50 @@
+{
+ "phong_cach": "",
+ "nhan_vat": {},
+ "anh": [
+  {
+   "ten": "lop/hem-trong",
+   "hat": 61,
+   "rong": 1024,
+   "cao": 576,
+   "co_mau": 1024,
+   "loi": "Edit image 1: remove the grandmother, her broom and the dust completely; show the empty alley ground and distant alley behind her. Keep everything else exactly identical: same framing, same houses, same lamp, same plants, same lighting.",
+   "mau": [
+    "../002-xom-nhieu-chuyen/anime/01-quet-san.png"
+   ]
+  },
+  {
+   "ten": "lop/sau-quet",
+   "hat": 72,
+   "rong": 1024,
+   "cao": 576,
+   "co_mau": 1024,
+   "loi": "Edit image 1: replace the entire background with a completely flat solid pure green #00FF00 screen. Keep the grandmother and her straw broom exactly as they are: same natural skin color, grey hair, purple floral pajamas, yellow straw broom, same pose, same size, same position, crisp ink outline. No ground, no shadow, no dust, no blue tint.",
+   "mau": [
+    "../002-xom-nhieu-chuyen/anime/01-quet-san.png"
+   ]
+  },
+  {
+   "ten": "lop/sau-lung",
+   "hat": 63,
+   "rong": 768,
+   "cao": 768,
+   "co_mau": 768,
+   "loi": "Over-the-shoulder rear view of the grandmother from image 1 seen from behind: back of her grey hair with topknot bun, big ear with gold earring, black and white checkered scarf, purple floral pajama shoulders, head and shoulders only, face not visible, dark blue night lighting with thin warm rim light, anime film style, isolated on a completely flat solid pure green #00FF00 chroma key background, no shadow, no floor, crisp ink outline.",
+   "mau": [
+    "../../nghien-cuu/anime/ba-sau.png"
+   ]
+  },
+  {
+   "ten": "lop/chau-cay",
+   "hat": 64,
+   "rong": 576,
+   "cao": 768,
+   "co_mau": 512,
+   "loi": "A large leafy tropical potted plant in a terracotta pot, dark night silhouette with blue rim light, anime film painted style, whole plant visible, isolated on a completely flat solid pure magenta #FF00FF chroma key background, no shadow.",
+   "mau": [
+    "../002-xom-nhieu-chuyen/anime/01-quet-san.png"
+   ]
+  }
+ ]
+}
