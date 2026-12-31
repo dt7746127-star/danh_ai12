@@ -56,7 +56,11 @@ const hong = (y, kc, r = 15) => o(-kc, y, r, r * .62, '#e8705a', 0).replace('/>'
 const giot = (x, y, k = 1, r = 0) => g(x, y, p('M0 -14 Q14 6 0 12 Q-14 6 0 -14 z', '#7fd0f5', 4), r, k);
 const hoa = (x, y, c = '#ffd9ec', k = 1) => g(x, y, [0, 72, 144, 216, 288].map(a => `<circle cx="${8 * Math.sin(a / 57.3)}" cy="${-8 * Math.cos(a / 57.3)}" r="6.5" fill="${c}"/>`).join('') + '<circle r="4.5" fill="#ffc41f"/>', 0, k);
 
+// Cây chổi, gốc toạ độ ở giữa cán
+const choi = () => line('M0 -120 V70', 14) + line('M0 -120 V70', 7, '#d9a766') + khoi('M-12 62 L12 62 Q26 100 52 138 L-52 138 Q-26 100 -12 62 z', '#c9a24a', line('M-4 74 L-34 136 M0 74 L-12 136 M2 74 L10 136 M6 74 L34 136', 3, '#8a6a24')) + line('M-15 72 H15', 8, '#e2463f');
+// b thêm: tai (cỡ tai), quet (góc chổi khi đang quét), quat: false (bỏ quạt), nghieng (nghiêng đầu)
 function baSau(b = {}) {
+  const quet = b.quet !== undefined, dx = ((b.tai || 1) - 1) * 62;
   const tim = '#a4469c', taiTo = b.tai || 1;
   const than = 'M-52 -212 Q-128 -160 -126 -86 Q-122 -44 -60 -42 L66 -42 Q126 -46 122 -92 Q114 -166 54 -212 z';
   const mat0 = 'M0 -80 Q58 -82 66 -34 Q70 -8 94 12 Q112 66 42 78 Q0 86 -42 78 Q-112 66 -94 12 Q-70 -8 -66 -34 Q-58 -82 0 -80 z';
@@ -70,13 +74,13 @@ function baSau(b = {}) {
     + mieng(2, 30, b.mieng === 'ha' ? 27 : 44, b, { rang: 'vang' }) + o(-58, 38, 5, 5, V, 0) + line('M-60 40 q-10 4 -12 13', 2)
     + line('M-34 88 Q0 98 34 88', 4);
   return ran + chi('M-46 -60 L-46 -30', tim, 48) + chi('M46 -60 L46 -30', tim, 48) + dep(-52, '#2f7fd1', -1) + dep(48, '#2f7fd1')
-    + chi('M66 -182 Q160 -178 136 -262', tim, 32) + tay(136, -282, 20, 'xoe', 1.1)
+    + (quet ? '' : chi(`M66 -182 Q${160 + dx} -170 ${136 + dx} ${-262 + dx * .1}`, tim, 32) + tay(136 + dx, -282 + dx * .1, 20, 'xoe', 1.1))
     + khoi(than, tim, [[-90, -110], [-58, -164], [-34, -84], [-6, -140], [36, -80], [54, -160], [94, -112], [-80, -60], [84, -58]].map(a => hoa(...a, '#ffd9ec', 1.15)).join('') + line('M0 -210 V-40', 4))
-    + g(-2, -276, dau, 5)
+    + g(-2, -276, dau, 5 + (b.nghieng || 0))
     + khoi('M-66 -212 Q0 -170 62 -212 Q74 -188 44 -174 Q0 -156 -48 -174 Q-76 -188 -66 -212 z', 'url(#ran)') + khoi('M20 -172 L52 -178 L62 -116 L30 -112 z', 'url(#ran)')
-    + chi('M-72 -176 Q-150 -120 -112 -126', tim, 32)
-    + line('M-112 -120 L-124 -178', 12) + line('M-112 -120 L-124 -178', 5, '#a8703a')
-    + khoi('M-122 -168 Q-176 -186 -172 -244 Q-138 -272 -92 -246 Q-82 -192 -122 -168 z', '#edc678', line('M-122 -170 L-156 -240 M-122 -170 L-130 -256 M-122 -170 L-104 -244', 3, '#a8703a')) + tay(-112, -124);
+    + (quet ? g(10, -146, choi(), 14 + b.quet) + chi('M-72 -176 Q-120 -96 -4 -112', tim, 32) + tay(2, -112) + chi('M72 -180 Q118 -120 30 -164', tim, 32) + tay(24, -166)
+    : chi('M-72 -176 Q-150 -120 -112 -126', tim, 32) + (b.quat === false ? '' : line('M-112 -120 L-124 -178', 12) + line('M-112 -120 L-124 -178', 5, '#a8703a')
+    + khoi('M-122 -168 Q-176 -186 -172 -244 Q-138 -272 -92 -246 Q-82 -192 -122 -168 z', '#edc678', line('M-122 -170 L-156 -240 M-122 -170 L-130 -256 M-122 -170 L-104 -244', 3, '#a8703a'))) + tay(-112, -124));
 }
 function coNam(b = {}) {
   const ao = '#1fa08f', moi = '#e02f4c';
@@ -202,7 +206,7 @@ function hem() {
     + p('M430 690 h60 l-8 80 h-44 z', '#c96a4a') + g(460, 690, khoi('M0 0 Q-60 -20 -56 -70 Q-20 -60 0 -20 Q0 -80 20 -100 Q40 -60 10 -10 Q50 -60 70 -40 Q50 0 0 0 z', '#3fae4a', '', 5));
 }
 const NV = { 'ba-sau': [baSau, 'Bà Sáu Loa', 'Trùm tin tức'], 'co-nam': [coNam, 'Cô Năm Bún', 'Nghe một thêm mười'], 'chu-tu': [chuTu, 'Chú Tư Thám Tử', 'Suy luận luôn sai'], 'anh-ti': [anhTi, 'Anh Tí', 'Nạn nhân tin đồn'], 'be-na': [beNa, 'Bé Na', 'Biết hết, không ai hỏi'], vet: [vet, 'Vẹt Lắm Lời', 'Nhại sai chữ quan trọng'], meo: [meo, 'Mèo &quot;Em&quot;', 'Khách mời tập 1'] };
-module.exports = { NV, hem };
+module.exports = { NV, hem, choi, g, line, p, o, mang, V };
 
 if (require.main === module) (async () => {
   const fs = require('fs'), path = require('path'), { chromium } = require('playwright');
