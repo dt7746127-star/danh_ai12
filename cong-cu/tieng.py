@@ -36,6 +36,15 @@ def de():
     t = tg(1.6); return np.sin(2 * np.pi * 4300 * t) * (np.sin(2 * np.pi * 28 * t) > 0) * ((t % .8) < .4) * np.sin(np.pi * np.minimum(1, (t % .8) / .4)) 
 def dap():
     t = tg(.9); return quet_tan(.9, 130, 38) * np.exp(-5 * t) + .6 * on(.9, 80, 1500) * np.exp(-16 * t)
+def tim():
+    """Một nhịp tim: thịch thịch."""
+    x = np.zeros(int(R * .7))
+    for s, a in ((0, 1), (.2, .7)):
+        t = tg(.3); i = int(s * R); x[i:i + len(t)] += a * quet_tan(.3, 85, 42) * np.exp(-14 * t)
+    return x
+def cang():
+    """Âm trầm căng thẳng, lớn dần trong 8 giây."""
+    t = tg(8); return sum(np.sin(2 * np.pi * f * t) for f in (55, 55.6, 82.5, 87.4)) * (t / 8) ** 1.3 * np.minimum(1, (8 - t) / .05)
 def nhac_ten():
     """Đoạn nhạc hiệu ngắn, tự viết."""
     x = np.zeros(int(R * 3.4))
