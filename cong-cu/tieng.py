@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Ghép tiếng động tự tạo và giọng đọc vào một cảnh hoạt hình.
   python3 cong-cu/tieng.py tap/002-xom-nhieu-chuyen/tieng-1.json
-File json: video, tieng_dong [[giây, tên, độ to]], giong [[giây, tên file trong am-thanh/ (không đuôi)]].
+File json: video, tieng_dong [[giây, tên, độ to]], giong [[giây, tên file trong am-thanh/ (không đuôi), ...]].
 Thiếu file giọng nào thì bỏ qua và báo tên."""
 import json, subprocess, sys, wave
 from pathlib import Path
@@ -57,7 +57,7 @@ def main(tep):
         s = int(giay * R); e = min(len(nen), s + len(x)); nen[s:e] += x[:e - s] * to
     for giay, ten, to in d["tieng_dong"]:
         x = globals()[ten](); dat(x / np.abs(x).max(), giay, to * .5)
-    for giay, ten in d.get("giong", []):
+    for giay, ten, *_ in d.get("giong", []):
         f = next((q for e in ("wav", "mp3", "m4a") if (q := tep.parent / "am-thanh" / f"{ten}.{e}").exists()), None)
         if f is None: thieu.append(ten); continue
         x = doc(f); dat(x / max(1e-6, np.abs(x).max()), giay, .9)

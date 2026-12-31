@@ -13,7 +13,10 @@ const thoai = [[3.4, 5.8, 'BÉ NA', 'Ngoại quét chỗ đó ba tiếng rồi.'
   [9.3, 12, 'ANH TÍ', 'Dạ, chiều nay em về ở với anh luôn!'], [14.2, 17, 'ANH TÍ', 'Anh lo chỗ ngủ cho em xong hết rồi!'], [18.3, 19.1, 'ANH TÍ', 'Ủa?'],
   [23.2, 25.4, 'BÀ SÁU', 'Tui hổng có nhiều chuyện nha!'], [30.2, 32.2, 'BÀ SÁU', 'Nhưng mà chuyện này...'], [33, 34.7, 'BÀ SÁU', 'PHẢI NHIỀU!'],
   [38.6, 41, 'BÉ NA', 'Mà có ai hỏi con đâu.']];
-const TEN = 41.4, dang = (t, n) => thoai.some(([a, c, m]) => m === n && trong(t, a, c - .15));
+// Miệng ngừng đúng lúc giọng đọc hết câu
+const doc = f => { try { return JSON.parse(require('fs').readFileSync(require('path').join(__dirname, f))); } catch { return {}; } };
+const dai = doc('am-thanh/dai.json'), het = Object.fromEntries((doc('tieng-1.json').giong || []).map(([a, ten]) => [a, a + (dai[ten] || 99)]));
+const TEN = 41.4, dang = (t, n) => thoai.some(([a, c, m]) => m === n && trong(t, a, Math.min(c - .15, het[a] || 99)));
 const cam = (x, y, z, s) => `<g transform="translate(960 540) scale(${z}) translate(${-x} ${-y})">${s}</g>`;
 const tia = (t, a, b) => mang('M0 0 H1920 V1080 H0 z', a) + g(960, 560, Array.from({ length: 12 }, (_, i) => mang(`M0 0 L${1400 * Math.cos(i * .5236)} ${1400 * Math.sin(i * .5236)} L${1400 * Math.cos(i * .5236 + .26)} ${1400 * Math.sin(i * .5236 + .26)} z`, b)).join(''), t * 14);
 

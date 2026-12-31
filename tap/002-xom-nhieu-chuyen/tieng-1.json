@@ -135,47 +135,80 @@
  "giong": [
   [
    3.4,
-   "c1-01-be-na"
+   "c1-01-be-na",
+   "BÉ NA",
+   "Ngoại quét chỗ đó ba tiếng rồi.",
+   2.6
   ],
   [
    6.2,
-   "c1-02-ba-sau"
+   "c1-02-ba-sau",
+   "BÀ SÁU",
+   "Suỵt! Ngoại đang bận... quét!",
+   2.9
   ],
   [
    9.3,
-   "c1-03-anh-ti"
+   "c1-03-anh-ti",
+   "ANH TÍ",
+   "Dạ, chiều nay em về ở với anh luôn!",
+   2.8
   ],
   [
    14.2,
-   "c1-04-anh-ti"
+   "c1-04-anh-ti",
+   "ANH TÍ",
+   "Anh lo chỗ ngủ cho em xong hết rồi!",
+   2.9
   ],
   [
    18.3,
-   "c1-05-anh-ti"
+   "c1-05-anh-ti",
+   "ANH TÍ",
+   "Ủa?",
+   0.8
   ],
   [
    23.2,
-   "c1-06-ba-sau"
+   "c1-06-ba-sau",
+   "BÀ SÁU",
+   "Tui hổng có nhiều chuyện nha!",
+   2.3
   ],
   [
    25.8,
-   "c1-07-vet"
+   "c1-07-vet",
+   "VẸT",
+   "Xạo! Xạo!",
+   1.4
   ],
   [
    30.2,
-   "c1-08-ba-sau"
+   "c1-08-ba-sau",
+   "BÀ SÁU",
+   "Nhưng mà chuyện này...",
+   2.2
   ],
   [
    33,
-   "c1-09-ba-sau"
+   "c1-09-ba-sau",
+   "BÀ SÁU",
+   "Phải nhiều!",
+   1.7
   ],
   [
    35.8,
-   "c1-10-ba-sau"
+   "c1-10-ba-sau",
+   "BÀ SÁU",
+   "Năm ơi Năm!",
+   1.7
   ],
   [
    38.6,
-   "c1-11-be-na"
+   "c1-11-be-na",
+   "BÉ NA",
+   "Mà có ai hỏi con đâu.",
+   2.6
   ]
  ]
 }
