@@ -13,3 +13,5 @@ Hoạt hình hài, giọng miền Nam, khoảng 3-4 phút mỗi tập.
 | **Bé Na**, 7 tuổi, cháu bà Sáu | Người tỉnh nhất xóm | "Con biết nè! Mà có ai hỏi con đâu." | Hai bím tóc, áo sọc xanh, cây kẹo mút |
 | **Vẹt Lắm Lời** | Nhắc lại, luôn sai đúng chữ quan trọng | (nhại) | Vẹt xanh, mỏ cam, đậu trước tiệm bà Sáu |
 
+## Hình vẽ
+Xem `nghien-cuu/nhan-vat/bang-nhan-vat.png`; mỗi nhân vật có ảnh nền trong suốt cùng thư mục. Hình vẽ bằng `cong-cu/nhan_vat.js`, đổi được mắt (`mo`, `nham`, `to`) và miệng (`cuoi`, `noi`, `ha`, `xeo`). Sửa ở đó rồi chạy `node cong-cu/nhan_vat.js` để xuất lại.
