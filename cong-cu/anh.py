@@ -25,7 +25,7 @@ def main(tep, ten):
     o = Ve.from_pretrained(KHO, text_encoder=None, tokenizer=None, torch_dtype=torch.bfloat16); o.set_progress_bar_config(disable=True)
     for a, c in zip(viec, chu):
         t = time.time(); mau = [Image.open(goc / m).convert("RGB") for m in a.get("mau", [])]
-        for m in mau: m.thumbnail((768, 768))  # ảnh mẫu nhỏ thì vẽ nhanh hơn
+        for m in mau: m.thumbnail((a.get("co_mau", 768),) * 2)  # ảnh mẫu nhỏ thì vẽ nhanh hơn
         x = o(prompt_embeds=c, image=mau or None, width=a.get("rong", 1024), height=a.get("cao", 576), num_inference_steps=4, guidance_scale=1.0, generator=torch.Generator().manual_seed(a.get("hat", 1))).images[0]
         (goc / a["ten"]).parent.mkdir(parents=True, exist_ok=True); x.save(goc / f"{a['ten']}.png"); print(a["ten"], f"{time.time() - t:.0f} giây", flush=True)
 if __name__ == "__main__":

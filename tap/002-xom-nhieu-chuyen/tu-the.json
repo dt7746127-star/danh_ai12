@@ -1,0 +1,61 @@
+{
+ "phong_cach": "",
+ "nhan_vat": {},
+ "anh": [
+  {
+   "ten": "anime/tu-the/15-mieng-mo",
+   "hat": 51,
+   "rong": 1024,
+   "cao": 576,
+   "co_mau": 1024,
+   "loi": "Edit image 1: the grandmother's mouth is now open mid-speech, showing the dark inside of the mouth. Keep everything else exactly identical: same framing, same pose, same background, same lighting, same line art.",
+   "mau": [
+    "anime/15-nhin-khan-gia.png"
+   ]
+  },
+  {
+   "ten": "anime/tu-the/15-nham-mat",
+   "hat": 52,
+   "rong": 1024,
+   "cao": 576,
+   "co_mau": 1024,
+   "loi": "Edit image 1: the grandmother's both eyes are now fully closed in a blink. Keep everything else exactly identical: same framing, same pose, same background, same lighting, same line art.",
+   "mau": [
+    "anime/15-nhin-khan-gia.png"
+   ]
+  },
+  {
+   "ten": "anime/tu-the/03-mieng-mo",
+   "hat": 53,
+   "rong": 1024,
+   "cao": 576,
+   "co_mau": 1024,
+   "loi": "Edit image 1: the little girl's mouth is now slightly open mid-speech, a small dark oval. Keep everything else exactly identical: same framing, same pose, same background, same lighting, same line art.",
+   "mau": [
+    "anime/03-be-na.png"
+   ]
+  },
+  {
+   "ten": "anime/tu-the/03-nham-mat",
+   "hat": 54,
+   "rong": 1024,
+   "cao": 576,
+   "co_mau": 1024,
+   "loi": "Edit image 1: the little girl's both eyes are now fully closed in a blink. Keep everything else exactly identical: same framing, same pose, same background, same lighting, same line art.",
+   "mau": [
+    "anime/03-be-na.png"
+   ]
+  },
+  {
+   "ten": "anime/tu-the/01-choi-phai",
+   "hat": 55,
+   "rong": 1024,
+   "cao": 576,
+   "co_mau": 1024,
+   "loi": "Edit image 1: the grandmother has swung her straw broom to the other side, the broom head now sweeps the ground on the right side of the picture, her arms and shoulders turned to follow. Keep the same framing, same background, same face, same clothes, same lighting, same line art.",
+   "mau": [
+    "anime/01-quet-san.png"
+   ]
+  }
+ ]
+}
