@@ -34,10 +34,12 @@ def nhom(tu):                       # cụm phụ đề một dòng, tối đa 2
     while b: a = tot[b][1]; ra.insert(0, tu[a:b]); b = a
     return ra
 
+def giong_vai(c):                   # "cao": nhân cao độ cho từng vai, giữ nguyên độ dài nên mốc chữ không lệch; "loc": bộ lọc ffmpeg thêm
+    k = c.get('cao', 1); return (f'aresample={SR},asetrate={int(SR*k)},aresample={SR},atempo={1/k:.5f},' if k != 1 else '')+(c['loc']+',' if c.get('loc') else '')
 t = 0.05; giong = []; T['phu_de'] = []
 for i, c in enumerate(T['canh']):
     f = d/'giong'/f'{i:02d}.wav'; g = d/'giong'/f'{i:02d}_n.wav'
-    sh('ffmpeg', '-v', 'error', '-y', '-i', f, '-af', f'highpass=f=70,atempo={a.nhip},equalizer=f=3200:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=3:attack=6:release=90:makeup=4dB,loudnorm=I=-16:TP=-2,aresample={SR}', '-ac', '1', g)
+    sh('ffmpeg', '-v', 'error', '-y', '-i', f, '-af', giong_vai(c)+f'highpass=f=70,atempo={a.nhip},equalizer=f=3200:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=3:attack=6:release=90:makeup=4dB,loudnorm=I=-16:TP=-2,aresample={SR}', '-ac', '1', g)
     x, _ = sf.read(g); L = len(x)/SR
     c['bd'] = 0 if i == 0 else t-.06; giong.append((t, x))
     D, C = cum(c['doc']), cum(c['chu']); assert len(D) == len(C), (i, D, C)
