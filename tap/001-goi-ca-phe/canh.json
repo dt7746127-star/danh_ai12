@@ -1,0 +1,140 @@
+{
+ "tieu_de": "Order Coffee in Vietnamese: 5 Phrases for Beginners",
+ "thumbnail": {
+  "nhan": "VIETNAMESE FOR BEGINNERS",
+  "dong_1": "Em ơi!",
+  "dong_2": "1 coffee"
+ },
+ "canh": [
+  {
+   "chu_lon": "Order coffee in Vietnam",
+   "loi_doc": "In two minutes, you'll order a Vietnamese iced coffee, change the sugar, and pay. All in Vietnamese.",
+   "ngon_ngu": "en",
+   "giay": 7,
+   "nhan": "VIETNAMESE FOR REAL LIFE"
+  },
+  {
+   "chu_lon": "First: Em ơi!",
+   "loi_doc": "To call the staff, say em ơi. Em means someone younger than you. If they look older, say anh ơi to a man, or chị ơi to a woman.",
+   "ngon_ngu": "en",
+   "giay": 10,
+   "nhan": "GET ATTENTION",
+   "ghi_chu": "Older man: Anh ơi!   Older woman: Chị ơi!"
+  },
+  {
+   "nhan": "LISTEN & REPEAT",
+   "chu_lon": "Em ơi!",
+   "phien_am": "em uh-ee",
+   "nghia": "Excuse me!",
+   "ghi_chu": "Said to staff younger than you",
+   "loi_doc": "Em ơi!",
+   "ngon_ngu": "vi",
+   "giay": 2.5,
+   "giay_nghi": 2.5
+  },
+  {
+   "nhan": "LISTEN & REPEAT",
+   "chu_lon": "Cho anh một cà phê sữa đá.",
+   "phien_am": "chaw ang moht cah feh soo-uh dah",
+   "nghia": "One iced milk coffee, please.",
+   "ghi_chu": "You're a woman? Say chị instead of anh",
+   "loi_doc": "Cho anh một cà phê sữa đá.",
+   "ngon_ngu": "vi",
+   "giay": 2.5,
+   "giay_nghi": 2.5
+  },
+  {
+   "chu_lon": "Not too sweet?",
+   "loi_doc": "Vietnamese iced coffee is made with condensed milk, so it's very sweet. Here's how to ask for less.",
+   "ngon_ngu": "en",
+   "giay": 7,
+   "nhan": "LOCAL TIP"
+  },
+  {
+   "nhan": "LISTEN & REPEAT",
+   "chu_lon": "Ít ngọt nha.",
+   "phien_am": "eet ngawt nyah",
+   "nghia": "Less sweet, please.",
+   "ghi_chu": "nha makes a request sound friendly (southern)",
+   "loi_doc": "Ít ngọt nha.",
+   "ngon_ngu": "vi",
+   "giay": 2.5,
+   "giay_nghi": 2.5
+  },
+  {
+   "nhan": "LISTEN & REPEAT",
+   "chu_lon": "Bao nhiêu tiền?",
+   "phien_am": "bow nyew tee-en",
+   "nghia": "How much is it?",
+   "ghi_chu": "bow rhymes with cow",
+   "loi_doc": "Bao nhiêu tiền?",
+   "ngon_ngu": "vi",
+   "giay": 2.5,
+   "giay_nghi": 2.5
+  },
+  {
+   "nhan": "LISTEN & REPEAT",
+   "chu_lon": "Cảm ơn em.",
+   "phien_am": "cahm uhn em",
+   "nghia": "Thank you.",
+   "ghi_chu": "Add em, anh or chị to sound natural",
+   "loi_doc": "Cảm ơn em.",
+   "ngon_ngu": "vi",
+   "giay": 2.5,
+   "giay_nghi": 2.5
+  },
+  {
+   "chu_lon": "Now the whole chat",
+   "loi_doc": "Now hear the whole conversation. Try to say each line before I do.",
+   "ngon_ngu": "en",
+   "giay": 5,
+   "nhan": "YOUR TURN"
+  },
+  {
+   "nhan": "Get their attention",
+   "chu_lon": "Em ơi!",
+   "loi_doc": "Em ơi!",
+   "ngon_ngu": "vi",
+   "giay": 2.5,
+   "giay_nghi": 1.5
+  },
+  {
+   "nhan": "Order your coffee",
+   "chu_lon": "Cho anh một cà phê sữa đá.",
+   "loi_doc": "Cho anh một cà phê sữa đá.",
+   "ngon_ngu": "vi",
+   "giay": 2.5,
+   "giay_nghi": 1.5
+  },
+  {
+   "nhan": "Ask for less sugar",
+   "chu_lon": "Ít ngọt nha.",
+   "loi_doc": "Ít ngọt nha.",
+   "ngon_ngu": "vi",
+   "giay": 2.5,
+   "giay_nghi": 1.5
+  },
+  {
+   "nhan": "Ask the price",
+   "chu_lon": "Bao nhiêu tiền?",
+   "loi_doc": "Bao nhiêu tiền?",
+   "ngon_ngu": "vi",
+   "giay": 2.5,
+   "giay_nghi": 1.5
+  },
+  {
+   "nhan": "Say thanks",
+   "chu_lon": "Cảm ơn em.",
+   "loi_doc": "Cảm ơn em.",
+   "ngon_ngu": "vi",
+   "giay": 2.5,
+   "giay_nghi": 1.5
+  },
+  {
+   "chu_lon": "Which drink next?",
+   "loi_doc": "Which Vietnamese drink should we order next? Tell me in the comments.",
+   "ngon_ngu": "en",
+   "giay": 5
+  }
+ ]
+}
