@@ -1,0 +1,17 @@
+{
+ "phong_cach": "Cinematic hand-drawn 2D anime film still, clean ink linework, cel shading, richly painted background, expressive comedic faces, southern Vietnam setting. No text, no watermark.",
+ "nhan_vat": {
+  "sau": "Ba Sau, a short plump 62-year-old Vietnamese grandmother with a round wide face, grey hair tied in a high topknot bun, narrow sly eyes, thick eyebrows, bulbous nose, large ears with small gold earrings, a black mole on her left cheek, wearing a purple floral short-sleeved pajama set, a black-and-white checkered scarf around her neck and blue flip-flops",
+  "nam": "Co Nam, a very tall and skinny 45-year-old Vietnamese woman with a long narrow face, big round eyes, red lipstick, black ponytail, conical straw hat, teal long-sleeved blouse and a red cooking apron, holding a metal soup ladle",
+  "tu": "Chu Tu, a stout 50-year-old Vietnamese man with a big belly, a huge black handlebar moustache, reddish nose, thick eyebrows, blue motorbike half-helmet, white tank top under an open brown short-sleeved shirt, grey shorts and green flip-flops, holding a magnifying glass",
+  "ti": "Anh Ti, a skinny 27-year-old Vietnamese man with spiky messy dark brown hair, big round black glasses, slightly protruding front teeth, a nervous smile, sweat drops, wearing an oversized plain mustard yellow t-shirt and blue shorts",
+  "na": "Be Na, a 7-year-old Vietnamese girl with a round face, two short upright pigtails tied with pink bands, bored half-closed eyes, an unimpressed deadpan expression, wearing an orange floral pajama set and holding a big pink swirl lollipop"
+ },
+ "anh": [
+  {"ten": "ba-sau", "rong": 768, "cao": 1024, "hat": 11, "loi": "Full body character design of {sau}. She cups one hand behind her ear, eavesdropping with a sly grin. Plain warm cream background."},
+  {"ten": "co-nam", "rong": 768, "cao": 1024, "hat": 12, "loi": "Full body character design of {nam}. She looks shocked and thrilled by gossip. Plain warm cream background."},
+  {"ten": "chu-tu", "rong": 768, "cao": 1024, "hat": 13, "loi": "Full body character design of {tu}. He squints like a suspicious detective. Plain warm cream background."},
+  {"ten": "anh-ti", "rong": 768, "cao": 1024, "hat": 14, "loi": "Full body character design of {ti}. He holds a phone to his ear. Plain warm cream background."},
+  {"ten": "be-na", "rong": 768, "cao": 1024, "hat": 15, "loi": "Full body character design of {na}. She stands with one hand on her hip. Plain warm cream background."}
+ ]
+}
