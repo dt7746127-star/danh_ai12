@@ -1,0 +1,37 @@
+{
+ "phong_cach": "Cinematic 2D anime feature film still, delicate ink linework, soft cel shading with rim light, richly painted atmospheric background, moody pre-dawn deep blue light with warm lamp glow, film composition, shallow depth of field. No text, no watermark.",
+ "nhan_vat": {},
+ "anh": [
+  {
+   "ten": "anime/01-quet-san",
+   "hat": 21,
+   "rong": 1024,
+   "cao": 576,
+   "loi": "Wide low-angle shot of a narrow Saigon alley at 5 am before sunrise: old tube houses, tangled overhead power lines, potted plants, one glowing street lamp, fireflies. The grandmother from image 1, same face, same grey topknot bun and same purple floral pajamas and checkered scarf, stands alone sweeping the ground with a straw broom, dust glowing in the lamp light.",
+   "mau": [
+    "../../nghien-cuu/anime/ba-sau.png"
+   ]
+  },
+  {
+   "ten": "anime/02-nghe-len",
+   "hat": 22,
+   "rong": 1024,
+   "cao": 576,
+   "loi": "Dramatic close-up of the grandmother from image 1, same face, bun, mole, purple floral pajamas and checkered scarf, in the foreground on the left, her eyes sliding sideways, cupping her hand behind her large ear, intensely eavesdropping. Behind her out of focus on the right, the skinny young man from image 2 with round glasses and yellow t-shirt talks happily on his phone inside a warmly lit window.",
+   "mau": [
+    "../../nghien-cuu/anime/ba-sau.png",
+    "../../nghien-cuu/anime/anh-ti.png"
+   ]
+  },
+  {
+   "ten": "anime/03-be-na",
+   "hat": 23,
+   "rong": 1024,
+   "cao": 576,
+   "loi": "Extreme close-up of the little girl from image 1, same face, same upright pigtails and orange floral pajamas, staring straight at the viewer with a completely deadpan unimpressed expression, holding her big pink swirl lollipop, dark blue alley with bokeh lights behind her.",
+   "mau": [
+    "../../nghien-cuu/anime/be-na.png"
+   ]
+  }
+ ]
+}
