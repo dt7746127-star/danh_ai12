@@ -1,0 +1,170 @@
+{
+ "ra": "thu-cu-dong.mp4",
+ "canh": [
+  {
+   "anh": "anime/01-quet-san.png",
+   "giay": 4,
+   "tu": [
+    1,
+    0.5,
+    0.5
+   ],
+   "den": [
+    1.35,
+    0.48,
+    0.62
+   ],
+   "doi": [
+    "anime/tu-the/01-choi-phai.png",
+    0.62
+   ]
+  },
+  {
+   "anh": "anime/03-be-na.png",
+   "giay": 3.4,
+   "tu": [
+    1.02,
+    0.5,
+    0.5
+   ],
+   "den": [
+    1.12,
+    0.5,
+    0.48
+   ],
+   "mieng": [
+    "anime/tu-the/03-mieng-mo.png",
+    [
+     474,
+     340,
+     572,
+     420
+    ]
+   ],
+   "mat": [
+    "anime/tu-the/03-nham-mat.png",
+    [
+     365,
+     222,
+     672,
+     312
+    ]
+   ],
+   "noi": [
+    [
+     4.4,
+     "am-thanh/c1-01-be-na.mp3"
+    ]
+   ],
+   "chop_mat": [
+    0.2,
+    2.9
+   ]
+  },
+  {
+   "anh": "anime/15-nhin-khan-gia.png",
+   "giay": 3.4,
+   "tu": [
+    1.05,
+    0.5,
+    0.45
+   ],
+   "den": [
+    1.35,
+    0.5,
+    0.4
+   ],
+   "mieng": [
+    "anime/tu-the/15-mieng-mo.png",
+    [
+     450,
+     290,
+     585,
+     408
+    ]
+   ],
+   "mat": [
+    "anime/tu-the/15-nham-mat.png",
+    [
+     430,
+     185,
+     640,
+     268
+    ]
+   ],
+   "noi": [
+    [
+     7.8,
+     "am-thanh/c1-06-ba-sau.mp3"
+    ]
+   ],
+   "chop_mat": [
+    0.15,
+    2.6,
+    2.9
+   ]
+  },
+  {
+   "anh": "anime/03-be-na.png",
+   "giay": 3.2,
+   "tu": [
+    1.1,
+    0.5,
+    0.48
+   ],
+   "den": [
+    1.3,
+    0.5,
+    0.45
+   ],
+   "mieng": [
+    "anime/tu-the/03-mieng-mo.png",
+    [
+     474,
+     340,
+     572,
+     420
+    ]
+   ],
+   "mat": [
+    "anime/tu-the/03-nham-mat.png",
+    [
+     365,
+     222,
+     672,
+     312
+    ]
+   ],
+   "noi": [
+    [
+     11.8,
+     "am-thanh/c1-11-be-na.mp3"
+    ]
+   ],
+   "chop_mat": [
+    0.35,
+    2.7
+   ]
+  }
+ ],
+ "thoai": [
+  [
+   4.4,
+   7.2,
+   "BÉ NA",
+   "Ngoại quét chỗ đó ba tiếng rồi."
+  ],
+  [
+   7.8,
+   10.6,
+   "BÀ SÁU",
+   "Tui hổng có nhiều chuyện nha!"
+  ],
+  [
+   11.8,
+   13.9,
+   "BÉ NA",
+   "Mà có ai hỏi con đâu."
+  ]
+ ]
+}
