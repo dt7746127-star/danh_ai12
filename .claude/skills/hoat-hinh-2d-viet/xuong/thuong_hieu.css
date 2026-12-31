@@ -1,0 +1,12 @@
+/* Bộ nhận diện: xanh bản tin, đỏ nóng, vàng, trắng. Phông: Barlow Condensed (tít), Be Vietnam Pro (phụ đề); cả hai SIL OFL. */
+@font-face{font-family:Tit;font-weight:700;src:url(phong/BarlowCondensed-700-normal.ttf)}
+@font-face{font-family:Tit;font-weight:800;src:url(phong/BarlowCondensed-800-normal.ttf)}
+@font-face{font-family:Tit;font-weight:900;font-style:italic;src:url(phong/BarlowCondensed-900-italic.ttf)}
+@font-face{font-family:Chu;font-weight:700;src:url(phong/BeVietnamPro-700-normal.ttf)}
+@font-face{font-family:Chu;font-weight:800;src:url(phong/BeVietnamPro-800-normal.ttf)}
+:root{--xanh:#0b46d6;--dam:#062a8a;--do:#e5202b;--vang:#ffd21a;--trang:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+/* logo: đặt font-size cho .lg là cả logo co giãn theo */
+.lg{display:inline-flex;align-items:center;font:italic 900 80px/1 Tit;white-space:nowrap}
+.lg .x{background:var(--do);color:#fff;padding:.2em .62em .2em .26em;font-size:.72em;transform:skewX(-9deg)}
+.lg .y{color:var(--vang);font-size:1.75em;line-height:.8;margin:-.2em 0 -.12em -.27em;transform:rotate(8deg);-webkit-text-stroke:.09em var(--dam);paint-order:stroke fill;position:relative}

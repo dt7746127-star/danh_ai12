@@ -1,0 +1,6 @@
+node_modules/
+.giong/
+.dung/
+__pycache__/
+*.mp4
+.DS_Store

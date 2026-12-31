@@ -1,0 +1,15 @@
+{
+ "ma": "mau_cho-noi",
+ "ngay": "01/01/2027",
+ "chuyen_muc": "CHUYỆN VUI",
+ "giong": "Mỹ Duyên",
+ "nguon": [{"bao": "Chuyện vui tự đặt", "url": ""}],
+ "canh": [
+  {"mau": "vui", "loi": "Sáng sớm, anh Hai ra chợ nổi mua ly cà phê, mà quên đem bóp!", "tit": ["CHỢ NỔI SÁNG SỚM", "ANH HAI QUÊN BÓP"],
+   "dan": [{"t": "QUÊN BÓP RỒI!", "co": 124, "y": 15, "mau": "vang", "xoay": -2, "tai": 0}], "am": [["boing", "quên đem bóp"]], "nghi": 0.2},
+  {"mau": "vui", "loi": "Bà Năm cười: thôi, để đó mai trả, mà mai nhớ quay lại nha!", "dan": [{"t": "MAI TRẢ NHA!", "co": 116, "y": 15, "mau": "trang", "tai": "mai trả"}], "am": [["keng", "mai trả"]]},
+  {"mau": "vui", "loi": "Ai dè hôm sau, anh Hai chở nguyên con heo đất ra trả!", "dan": [{"t": "TRẢ BẰNG HEO!", "co": 116, "y": 15, "mau": "do", "tai": "con heo đất"}], "am": [["bung", "con heo đất"], ["cuoi", "ra trả"]], "nghi": 0.5},
+  {"mau": "vui", "loi": "Nhà bạn ai hay quên bóp nhất? Gắn tên vô đây coi!", "dan": [{"t": "AI HAY QUÊN?", "co": 124, "y": 15, "mau": "vang", "tai": "quên bóp"}], "am": [["bop", "Gắn tên"]]},
+  {"mau": "ket", "loi": "Ấn theo dõi kênh, coi tiếp chuyện vui nha!"}
+ ]
+}
