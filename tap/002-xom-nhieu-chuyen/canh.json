@@ -1,0 +1,292 @@
+{
+ "tieu_de": "Anh Tí Có Vợ Mà Cả Xóm Biết Trước | Xóm Nhiều Chuyện Tập 1",
+ "mo_ta_hinh": {
+  "c1": "Hẻm Sài Gòn sáng sớm, bà Sáu cầm chổi đứng im, lỗ tai phình to hướng về cửa sổ nhà anh Tí đang nghe điện thoại",
+  "c2": "Quán bún riêu vỉa hè, bà Sáu ghé sát cô Năm thì thầm, bé Na giơ tay, vẹt đậu trên bảng hiệu",
+  "c3": "Đầu hẻm, chú Tư nấp sau cột điện nhỏ hơn bụng, cầm sổ tay vẽ sơ đồ, cô Năm há miệng cạnh thùng hàng to",
+  "c4": "Toàn cảnh hẻm, bong bóng thoại khổng lồ kẹt giữa hai mái nhà, cả xóm thò đầu ra cửa sổ, bé Na thở dài",
+  "c5": "Chiều, trước nhà anh Tí, cả xóm ôm tã, nôi, nồi cháo, băng rôn CHÚC MỪNG 30 CHÁU, anh Tí ngơ ngác",
+  "c6": "Con mèo tam thể tròn vo thò đầu khỏi thùng, cả xóm đứng hình, băng rôn rớt một đầu",
+  "c7": "Mèo mẹ và ba mèo con trong nôi, chú Tư gỡ kính râm, bà Sáu phe phẩy quạt đắc thắng",
+  "c8": "Cận mặt bà Sáu sát màn hình, tay che miệng thì thầm"
+ },
+ "thumbnail": {
+  "nhan": "XÓM NHIỀU CHUYỆN",
+  "dong_1": "SINH",
+  "dong_2": "30?!"
+ },
+ "canh": [
+  {
+   "hinh": "c1",
+   "nhan": "ANH TÍ",
+   "chu_lon": "Dạ, chiều nay em về ở với anh luôn. Anh lo chỗ ngủ cho em xong hết rồi!",
+   "loi_doc": "Dạ, chiều nay em về ở với anh luôn. Anh lo chỗ ngủ cho em xong hết rồi!",
+   "giay": 5.1,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c1",
+   "nhan": "BÀ SÁU",
+   "chu_lon": "Tui hổng có nhiều chuyện nha. Nhưng mà chuyện này... phải nhiều!",
+   "loi_doc": "Tui hổng có nhiều chuyện nha. Nhưng mà chuyện này... phải nhiều!",
+   "giay": 4.6,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c2",
+   "nhan": "BÀ SÁU",
+   "chu_lon": "Năm ơi Năm! Thằng Tí sắp rước vợ về!",
+   "loi_doc": "Năm ơi Năm! Thằng Tí sắp rước vợ về!",
+   "giay": 2.6,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c2",
+   "nhan": "CÔ NĂM",
+   "chu_lon": "Trời đất ơi, thiệt hả? Vợ con ai vậy chị?",
+   "loi_doc": "Trời đất ơi, thiệt hả? Vợ con ai vậy chị?",
+   "giay": 2.9,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c2",
+   "nhan": "BÀ SÁU",
+   "chu_lon": "Đâu có biết. Nghe nó nói nhỏ nhẹ lắm.",
+   "loi_doc": "Đâu có biết. Nghe nó nói nhỏ nhẹ lắm.",
+   "giay": 2.6,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c2",
+   "nhan": "CÔ NĂM",
+   "chu_lon": "Nhỏ nhẹ... là phải giấu. Phải giấu... là vợ Tây rồi!",
+   "loi_doc": "Nhỏ nhẹ... là phải giấu. Phải giấu... là vợ Tây rồi!",
+   "giay": 3.7,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c2",
+   "nhan": "VẸT",
+   "chu_lon": "Vợ Tây! Vợ Tây!",
+   "loi_doc": "Vợ Tây! Vợ Tây!",
+   "giay": 1.6,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c2",
+   "nhan": "BÉ NA",
+   "chu_lon": "Ngoại ơi, con biết nè...",
+   "loi_doc": "Ngoại ơi, con biết nè...",
+   "giay": 1.7,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c2",
+   "nhan": "BÀ SÁU",
+   "chu_lon": "Con nít ăn kẹo đi, người lớn đang làm việc!",
+   "loi_doc": "Con nít ăn kẹo đi, người lớn đang làm việc!",
+   "giay": 3.1,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c3",
+   "nhan": "CHÚ TƯ",
+   "chu_lon": "\"Sữa... khăn giấy... nệm nhỏ...\"",
+   "loi_doc": "\"Sữa... khăn giấy... nệm nhỏ...\"",
+   "giay": 2.3,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c3",
+   "nhan": "CHÚ TƯ",
+   "chu_lon": "Theo phân tích của tui: có sữa, có khăn, có nệm nhỏ... Vợ thằng Tí có bầu!",
+   "loi_doc": "Theo phân tích của tui: có sữa, có khăn, có nệm nhỏ... Vợ thằng Tí có bầu!",
+   "giay": 5.3,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c3",
+   "nhan": "CÔ NĂM",
+   "chu_lon": "Trời đất ơi! Mấy đứa?",
+   "loi_doc": "Trời đất ơi! Mấy đứa?",
+   "giay": 1.6,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c3",
+   "nhan": "CHÚ TƯ",
+   "chu_lon": "Thùng to vầy... ...sinh ba!",
+   "loi_doc": "Thùng to vầy... ...sinh ba!",
+   "giay": 1.9,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c3",
+   "nhan": "VẸT",
+   "chu_lon": "Sinh ba mươi! Sinh ba mươi!",
+   "loi_doc": "Sinh ba mươi! Sinh ba mươi!",
+   "giay": 1.9,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c3",
+   "nhan": "CẢ XÓM",
+   "chu_lon": "BA MƯƠI?!",
+   "loi_doc": "BA MƯƠI?!",
+   "giay": 1.6,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c4",
+   "nhan": "NGƯỜI 1",
+   "chu_lon": "Anh Tí có vợ Tây!",
+   "loi_doc": "Anh Tí có vợ Tây!",
+   "giay": 1.6,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c4",
+   "nhan": "NGƯỜI 2",
+   "chu_lon": "Vợ Tây có bầu!",
+   "loi_doc": "Vợ Tây có bầu!",
+   "giay": 1.6,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c4",
+   "nhan": "NGƯỜI 3",
+   "chu_lon": "Bầu ba mươi đứa!",
+   "loi_doc": "Bầu ba mươi đứa!",
+   "giay": 1.6,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c4",
+   "nhan": "NGƯỜI 4",
+   "chu_lon": "Mở nhà trẻ hả? Cho tui gửi thằng Tèo!",
+   "loi_doc": "Mở nhà trẻ hả? Cho tui gửi thằng Tèo!",
+   "giay": 2.6,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c4",
+   "nhan": "BÉ NA",
+   "chu_lon": "Mà có ai hỏi con đâu.",
+   "loi_doc": "Mà có ai hỏi con đâu.",
+   "giay": 1.6,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c5",
+   "nhan": "ANH TÍ",
+   "chu_lon": "Dạ... nhà mình có tiệc hả cô chú?",
+   "loi_doc": "Dạ... nhà mình có tiệc hả cô chú?",
+   "giay": 2.4,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c5",
+   "nhan": "BÀ SÁU",
+   "chu_lon": "Khỏi giấu! Cả xóm thương con. Vợ con đâu?",
+   "loi_doc": "Khỏi giấu! Cả xóm thương con. Vợ con đâu?",
+   "giay": 2.9,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c5",
+   "nhan": "ANH TÍ",
+   "chu_lon": "Dạ... hổng phải vậy đâu... con đâu có vợ...",
+   "loi_doc": "Dạ... hổng phải vậy đâu... con đâu có vợ...",
+   "giay": 3.1,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c5",
+   "nhan": "CÔ NĂM",
+   "chu_lon": "Trời đất ơi, nó bỏ con lại rồi hả?",
+   "loi_doc": "Trời đất ơi, nó bỏ con lại rồi hả?",
+   "giay": 2.4,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c5",
+   "nhan": "CHÚ TƯ",
+   "chu_lon": "Theo phân tích của tui, cô ấy đang ở... trong cái thùng đó!",
+   "loi_doc": "Theo phân tích của tui, cô ấy đang ở... trong cái thùng đó!",
+   "giay": 4.2,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c6",
+   "nhan": "MÈO",
+   "chu_lon": "Meo.",
+   "loi_doc": "Meo.",
+   "giay": 1.6,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c6",
+   "nhan": "ANH TÍ",
+   "chu_lon": "Dạ, đây là \"em\" đó. Con nhận nuôi mèo bị bỏ rơi. Sáng con nói chuyện với bên trạm cứu hộ, rồi con... nói với nó luôn.",
+   "loi_doc": "Dạ, đây là \"em\" đó. Con nhận nuôi mèo bị bỏ rơi. Sáng con nói chuyện với bên trạm cứu hộ, rồi con... nói với nó luôn.",
+   "giay": 8.4,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c6",
+   "nhan": "BÀ SÁU",
+   "chu_lon": "Ủa, vậy sao hổng ai nói tui biết?",
+   "loi_doc": "Ủa, vậy sao hổng ai nói tui biết?",
+   "giay": 2.4,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c6",
+   "nhan": "BÉ NA",
+   "chu_lon": "Con biết từ sáng. Mà có ai hỏi con đâu!",
+   "loi_doc": "Con biết từ sáng. Mà có ai hỏi con đâu!",
+   "giay": 2.8,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c7",
+   "nhan": "ANH TÍ",
+   "chu_lon": "Mà sao em mập dữ vậy ta...",
+   "loi_doc": "Mà sao em mập dữ vậy ta...",
+   "giay": 1.9,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c7",
+   "nhan": "CHÚ TƯ",
+   "chu_lon": "Sinh. Ba.",
+   "loi_doc": "Sinh. Ba.",
+   "giay": 1.6,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c7",
+   "nhan": "BÀ SÁU",
+   "chu_lon": "Thấy chưa! Tui nói có sai đâu!",
+   "loi_doc": "Thấy chưa! Tui nói có sai đâu!",
+   "giay": 2.1,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c7",
+   "nhan": "VẸT",
+   "chu_lon": "Còn hai mươi bảy! Còn hai mươi bảy!",
+   "loi_doc": "Còn hai mươi bảy! Còn hai mươi bảy!",
+   "giay": 2.5,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c8",
+   "nhan": "BÀ SÁU",
+   "chu_lon": "Xóm của bạn có chuyện gì hông? Kể tui nghe ở bình luận. Tui hứa... chỉ kể cho cả xóm thôi!",
+   "loi_doc": "Xóm của bạn có chuyện gì hông? Kể tui nghe ở bình luận. Tui hứa... chỉ kể cho cả xóm thôi!",
+   "giay": 6.4,
+   "giay_nghi": 0.6
+  }
+ ]
+}

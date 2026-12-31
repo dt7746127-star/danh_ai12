@@ -1,6 +1,6 @@
 # Văn phòng YouTube AI
 
-Kênh video AI dạy tiếng cho người mới bắt đầu. Luôn trả lời chủ kênh bằng tiếng Việt, đơn giản, không thuật ngữ code.
+Kênh hoạt hình hài **Xóm Nhiều Chuyện**, cho người Việt, giọng miền Nam. Nhân vật và công thức series: `nghien-cuu/nhan-vat.md` (giữ nhất quán mọi tập). Luôn trả lời chủ kênh bằng tiếng Việt, đơn giản, không thuật ngữ code.
 
 ## Đội (trong `.claude/agents/`)
 1. `nghien-cuu-ngach`: tìm và chấm điểm ngách, đề xuất ý tưởng
@@ -13,7 +13,7 @@ Lệnh: `/tim-ngach [chủ đề]`, `/lam-video [ý tưởng]`.
 
 ## Cấu trúc
 - `nghien-cuu/`: `ngach.md` (ngách đang chọn), `bai-hoc.md` (bài học từ số liệu)
-- `tap/NNN-ten/`: mỗi video một thư mục: `canh.json`, `am-thanh/01.mp3`..., `video.mp4`, `thumbnail.png`, `dang.md`
+- `tap/NNN-ten/`: mỗi video một thư mục: `canh.json`, `hinh/c1.png`..., `am-thanh/01.mp3`..., `video.mp4`, `thumbnail.png`, `dang.md`
 - `cong-cu/dung_video.py`, `cong-cu/youtube.py`
 
 ## Quy tắc chung
@@ -22,4 +22,4 @@ Lệnh: `/tim-ngach [chủ đề]`, `/lam-video [ý tưởng]`.
 - Tốn credit ElevenLabs (giọng, ảnh, video): báo chi phí và số credit còn lại, chờ đồng ý rồi mới tạo.
 - Không sao chép kịch bản, hình hay nhạc của kênh khác. Chỉ học cấu trúc và chủ đề.
 - YouTube không cho kiếm tiền với nội dung làm hàng loạt theo khuôn. Mỗi tập phải có tình huống, ví dụ và góc nhìn riêng.
-- Kiến thức ngôn ngữ phải đúng. Câu nào không chắc thì đánh dấu để chủ kênh kiểm tra.
+- Cười cùng nhân vật, không chế giễu vùng miền, ngoại hình, giới tính hay người có thật.

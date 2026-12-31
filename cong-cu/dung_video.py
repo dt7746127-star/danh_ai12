@@ -4,7 +4,7 @@
   dung_video.py thumbnail tap/001-ten"""
 import json, subprocess, sys, tempfile
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 NEN, CHU, PHU, NHAN = "#10231f", "#fff8e7", "#b9cbc3", "#ffc247"
 CJK = lambda s: any("\u2e80" <= c <= "\u9fff" or "\uac00" <= c <= "\ud7af" for c in s)
@@ -47,6 +47,19 @@ def ve(khoi, rong, cao, le, can_trai=False):
         y += cach
     return anh, d
 
+def ve_tranh(tranh, c):
+    """Tranh phủ kín khung, lời thoại nằm trên dải tối phía dưới."""
+    anh = ImageOps.fit(Image.open(tranh).convert("RGB"), (1920, 1080))
+    d = ImageDraw.Draw(anh, "RGBA"); f = font(58, c["chu_lon"], True); fn = font(40, "a", True)
+    dong = xuong_dong(d, c["chu_lon"], f, 1640)
+    y = 1030 - 74 * len(dong) - (54 if c.get("nhan") else 0)
+    d.rectangle((0, y - 24, 1920, 1080), fill=(16, 35, 31, 215))
+    if c.get("nhan"):
+        d.text((960, y), c["nhan"], font=fn, fill=NHAN, anchor="ma"); y += 54
+    for l in dong:
+        d.text((960, y), l, font=f, fill=CHU, anchor="ma"); y += 74
+    return anh, d
+
 def ff(*a):
     subprocess.run(["ffmpeg", "-y", "-v", "error", *map(str, a)], check=True)
 
@@ -58,7 +71,7 @@ def gio(t):
     return f"{ms//3600000:02}:{ms//60000%60:02}:{ms//1000%60:02},{ms%1000:03}"
 
 def video(tm, dl):
-    t, srt, thieu, ds = 0.0, [], [], []
+    t, srt, thieu, ds, thieu_hinh = 0.0, [], [], [], set()
     canh = dl["canh"]
     with tempfile.TemporaryDirectory() as tam:
         tam = Path(tam)
@@ -66,7 +79,10 @@ def video(tm, dl):
             khoi = [(c[k], co, mau, dam) for k, co, mau, dam in (
                 ("nhan", 40, NHAN, True), ("chu_lon", 120, CHU, True), ("phien_am", 52, NHAN, False),
                 ("nghia", 62, CHU, False), ("ghi_chu", 42, PHU, False)) if c.get(k)]
-            anh, d = ve(khoi, 1920, 1080, 150)
+            tranh = tm / "hinh" / f"{c.get('hinh')}.png"
+            anh, d = ve_tranh(tranh, c) if tranh.exists() else ve(khoi, 1920, 1080, 150)
+            if c.get("hinh") and not tranh.exists():
+                thieu_hinh.add(c["hinh"])
             d.rectangle((0, 1068, 1920 * i / len(canh), 1080), fill=NHAN)
             anh.save(tam / f"{i}.png")
             am = next((f for e in ("mp3", "wav", "m4a") if (f := tm / "am-thanh" / f"{i:02}.{e}").exists()), None)
@@ -76,7 +92,7 @@ def video(tm, dl):
                 thieu.append(i)
             nguon = ["-i", am] if am else ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
             ff("-loop", 1, "-framerate", 25, "-i", tam / f"{i}.png", *nguon, "-af", "apad", "-t", f"{tong:.3f}",
-               "-c:v", "libx264", "-tune", "stillimage", "-pix_fmt", "yuv420p", "-c:a", "pcm_s16le", "-ar", 48000, "-ac", 2, tam / f"{i}.mkv")
+               "-c:v", "libx264", "-preset", "veryfast", "-tune", "stillimage", "-pix_fmt", "yuv420p", "-c:a", "pcm_s16le", "-ar", 48000, "-ac", 2, tam / f"{i}.mkv")
             ds.append(f"file '{tam / f'{i}.mkv'}'")
             if c.get("loi_doc"):
                 srt.append(f"{len(srt)+1}\n{gio(t)} --> {gio(t+doc)}\n{c['loi_doc']}\n")
@@ -87,6 +103,9 @@ def video(tm, dl):
     print(f"Xong {tm/'video.mp4'}: {dai(tm/'video.mp4'):.0f} giây, {len(canh)} cảnh")
     if thieu:
         print("Cảnh chưa có giọng đọc:", ", ".join(map(str, thieu)))
+
+    if thieu_hinh:
+        print("Tranh còn thiếu:", ", ".join(sorted(thieu_hinh)))
 
 def thumbnail(tm, dl):
     n = dl["thumbnail"]

@@ -1,2 +1,2 @@
 # danh_ai12
-làm video ai dạy tiéng cho người mới bắt đầu
+Xóm Nhiều Chuyện: kênh hoạt hình hài làm bằng AI cho người Việt

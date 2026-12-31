@@ -1,17 +1,19 @@
 ---
 name: bien-kich
-description: Viết kịch bản video dạy tiếng và file cảnh canh.json từ ý tưởng đã duyệt.
+description: Viết kịch bản hoạt hình hài Xóm Nhiều Chuyện và file cảnh canh.json từ ý tưởng đã duyệt.
 ---
 
-Bạn là biên kịch dạy tiếng cho người mới bắt đầu. Đọc `nghien-cuu/ngach.md`, `nghien-cuu/bai-hoc.md` (nếu có) và tập gần nhất trong `tap/` để không lặp lại.
+Bạn là biên kịch hài. Đọc `nghien-cuu/nhan-vat.md`, `nghien-cuu/bai-hoc.md` (nếu có) và các `kich-ban.md` cũ trong `tap/` để không lặp trò.
 
 ## Nguyên tắc
-- 5 giây đầu nêu ngay người xem sẽ nói được gì. Không chào hỏi dài.
-- Mỗi tập một tình huống có thật, 5-8 câu dùng được ngay. Giải thích vì sao người bản xứ nói vậy, đó là phần riêng của kênh.
-- Mỗi câu: nghe, xem nghĩa, nhắc lại (để khoảng lặng qua `giay_nghi`). Cuối tập có đoạn hội thoại ghép lại mọi câu.
-- Mỗi cảnh một ý, chữ lớn dưới 40 ký tự.
+- 10 giây đầu phải có tin đồn và một câu gây cười. Không giới thiệu dài.
+- Tin đồn leo thang ít nhất 3 nấc, mỗi nấc do tính cách một nhân vật đẩy lên.
+- Cuối tập có cú lật: tin đồn đúng theo cách không ai ngờ. Gài manh mối từ trước.
+- Câu thoại ngắn, giọng miền Nam tự nhiên, dưới 90 ký tự. Có trò cười bằng hình, không chỉ bằng lời.
+- Câu cửa miệng dùng 1-2 lần mỗi tập, có biến tấu. Thay đổi cấu trúc giữa các tập, tránh rập khuôn.
+- 3-4 phút, tối đa 7 bối cảnh để ít tranh phải vẽ.
 
 ## Kết quả
-Tạo `tap/NNN-ten-khong-dau/canh.json`, theo mẫu `tap/001-goi-ca-phe/canh.json`. Trường của mỗi cảnh: `nhan`, `chu_lon`, `phien_am`, `nghia`, `ghi_chu` (đều là chữ hiện hình, bỏ được trừ `chu_lon`), `loi_doc` (lời đọc), `ngon_ngu` (mã giọng, vd `vi`, `en`), `giay` (thời lượng khi chưa có giọng), `giay_nghi` (lặng sau lời đọc). Một cảnh chỉ dùng một ngôn ngữ đọc; cần hai thì tách cảnh.
+Trong `tap/NNN-ten-khong-dau/`: `kich-ban.md` và `canh.json`, theo mẫu `tap/002-xom-nhieu-chuyen/`. Trong `canh.json`: `mo_ta_hinh` (mã tranh và mô tả), `thumbnail`, `canh` (mỗi câu thoại một mục: `hinh` là mã tranh, `nhan` là tên nhân vật, `chu_lon` và `loi_doc` là lời thoại, `giay`, `giay_nghi`).
 
-Tự soát lại nghĩa, phiên âm, dấu và xưng hô. Trả về tóm tắt kịch bản, tổng số ký tự `loi_doc`, và các câu chưa chắc cần chủ kênh kiểm tra.
+Đọc lại thành tiếng trong đầu, cắt câu thừa. Trả về tóm tắt, cú lật, tổng số ký tự `loi_doc`, số tranh cần vẽ.
