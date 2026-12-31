@@ -18,18 +18,90 @@
  "canh": [
   {
    "hinh": "c1",
-   "nhan": "ANH TÍ",
-   "chu_lon": "Dạ, chiều nay em về ở với anh luôn. Anh lo chỗ ngủ cho em xong hết rồi!",
-   "loi_doc": "Dạ, chiều nay em về ở với anh luôn. Anh lo chỗ ngủ cho em xong hết rồi!",
-   "giay": 5.1,
+   "nhan": "BÉ NA",
+   "chu_lon": "Ngoại quét chỗ đó ba tiếng rồi.",
+   "loi_doc": "Ngoại quét chỗ đó ba tiếng rồi.",
+   "giay": 2.4,
    "giay_nghi": 0.6
   },
   {
    "hinh": "c1",
    "nhan": "BÀ SÁU",
-   "chu_lon": "Tui hổng có nhiều chuyện nha. Nhưng mà chuyện này... phải nhiều!",
-   "loi_doc": "Tui hổng có nhiều chuyện nha. Nhưng mà chuyện này... phải nhiều!",
-   "giay": 4.6,
+   "chu_lon": "Suỵt! Ngoại đang bận... quét!",
+   "loi_doc": "Suỵt! Ngoại đang bận... quét!",
+   "giay": 2.6,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c1",
+   "nhan": "ANH TÍ",
+   "chu_lon": "Dạ, chiều nay em về ở với anh luôn!",
+   "loi_doc": "Dạ, chiều nay em về ở với anh luôn!",
+   "giay": 2.7,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c1",
+   "nhan": "ANH TÍ",
+   "chu_lon": "Anh lo chỗ ngủ cho em xong hết rồi!",
+   "loi_doc": "Anh lo chỗ ngủ cho em xong hết rồi!",
+   "giay": 2.8,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c1",
+   "nhan": "ANH TÍ",
+   "chu_lon": "Ủa?",
+   "loi_doc": "Ủa?",
+   "giay": 0.8,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c1",
+   "nhan": "BÀ SÁU",
+   "chu_lon": "Tui hổng có nhiều chuyện nha!",
+   "loi_doc": "Tui hổng có nhiều chuyện nha!",
+   "giay": 2.2,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c1",
+   "nhan": "VẸT",
+   "chu_lon": "Xạo! Xạo!",
+   "loi_doc": "Xạo! Xạo!",
+   "giay": 1.3,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c1",
+   "nhan": "BÀ SÁU",
+   "chu_lon": "Nhưng mà chuyện này...",
+   "loi_doc": "Nhưng mà chuyện này...",
+   "giay": 2.0,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c1",
+   "nhan": "BÀ SÁU",
+   "chu_lon": "PHẢI NHIỀU!",
+   "loi_doc": "PHẢI NHIỀU!",
+   "giay": 1.7,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c1",
+   "nhan": "BÀ SÁU",
+   "chu_lon": "Năm ơi Nămmm!!!",
+   "loi_doc": "Năm ơi Nămmm!!!",
+   "giay": 1.5,
+   "giay_nghi": 0.6
+  },
+  {
+   "hinh": "c1",
+   "nhan": "BÉ NA",
+   "chu_lon": "Mà có ai hỏi con đâu.",
+   "loi_doc": "Mà có ai hỏi con đâu.",
+   "giay": 2.4,
    "giay_nghi": 0.6
   },
   {

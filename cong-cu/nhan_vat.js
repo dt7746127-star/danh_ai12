@@ -59,13 +59,14 @@ const hoa = (x, y, c = '#ffd9ec', k = 1) => g(x, y, [0, 72, 144, 216, 288].map(a
 // Cây chổi, gốc toạ độ ở giữa cán
 const choi = () => line('M0 -120 V70', 14) + line('M0 -120 V70', 7, '#d9a766') + khoi('M-12 62 L12 62 Q26 100 52 138 L-52 138 Q-26 100 -12 62 z', '#c9a24a', line('M-4 74 L-34 136 M0 74 L-12 136 M2 74 L10 136 M6 74 L34 136', 3, '#8a6a24')) + line('M-15 72 H15', 8, '#e2463f');
 // b thêm: tai (cỡ tai), quet (góc chổi khi đang quét), quat: false (bỏ quạt), nghieng (nghiêng đầu)
+const vanhTai = () => khoi('M-10 34 Q-22 -46 20 -48 Q58 -44 46 0 Q38 40 8 46 z', DA, line('M8 -28 Q36 -30 28 -4 Q22 10 14 6 Q4 26 14 26', 4, '#a85b3a')) + o(10, 52, 7, 9, '#ffc41f', 4);
 function baSau(b = {}) {
-  const quet = b.quet !== undefined, dx = ((b.tai || 1) - 1) * 62;
-  const tim = '#a4469c', taiTo = b.tai || 1;
+  const quet = b.quet !== undefined, dx = ((b.tai ?? 1) - 1) * 62;
+  const tim = '#a4469c', taiTo = b.tai ?? 1;
   const than = 'M-52 -212 Q-128 -160 -126 -86 Q-122 -44 -60 -42 L66 -42 Q126 -46 122 -92 Q114 -166 54 -212 z';
   const mat0 = 'M0 -80 Q58 -82 66 -34 Q70 -8 94 12 Q112 66 42 78 Q0 86 -42 78 Q-112 66 -94 12 Q-70 -8 -66 -34 Q-58 -82 0 -80 z';
   const dau = g(-14, -118, line('M-46 -10 L46 14', 9) + line('M-46 -10 L46 14', 4, '#e2463f') + khoi('M-36 10 Q-48 -34 0 -38 Q48 -34 36 12 Q0 26 -36 10 z', '#77707c', line('M-20 -14 q20 -16 38 2 M-14 2 q16 -10 28 0', 3)))
-    + g(82, -14, khoi('M-10 34 Q-22 -46 20 -48 Q58 -44 46 0 Q38 40 8 46 z', DA, line('M8 -28 Q36 -30 28 -4 Q22 10 14 6 Q4 26 14 26', 4, '#a85b3a')) + o(10, 52, 7, 9, '#ffc41f', 4), 8, taiTo)
+    + (taiTo ? g(82, -14, vanhTai(), 8, taiTo) : '')
     + khoi(mat0, DA)
     + khoi('M-70 -16 Q-82 -98 0 -100 Q82 -98 70 -16 Q50 -62 0 -60 Q-50 -62 -70 -16 z', '#77707c', line('M-50 -50 Q-30 -84 0 -88 M-26 -56 Q-10 -78 16 -84', 3))
     + line('M-52 -56 q18 -16 36 -4', 8, '#4d4552') + line('M18 -64 q20 -10 36 8', 8, '#4d4552')
@@ -206,7 +207,7 @@ function hem() {
     + p('M430 690 h60 l-8 80 h-44 z', '#c96a4a') + g(460, 690, khoi('M0 0 Q-60 -20 -56 -70 Q-20 -60 0 -20 Q0 -80 20 -100 Q40 -60 10 -10 Q50 -60 70 -40 Q50 0 0 0 z', '#3fae4a', '', 5));
 }
 const NV = { 'ba-sau': [baSau, 'Bà Sáu Loa', 'Trùm tin tức'], 'co-nam': [coNam, 'Cô Năm Bún', 'Nghe một thêm mười'], 'chu-tu': [chuTu, 'Chú Tư Thám Tử', 'Suy luận luôn sai'], 'anh-ti': [anhTi, 'Anh Tí', 'Nạn nhân tin đồn'], 'be-na': [beNa, 'Bé Na', 'Biết hết, không ai hỏi'], vet: [vet, 'Vẹt Lắm Lời', 'Nhại sai chữ quan trọng'], meo: [meo, 'Mèo &quot;Em&quot;', 'Khách mời tập 1'] };
-module.exports = { NV, hem, choi, g, line, p, o, mang, V };
+module.exports = { NV, hem, choi, vanhTai, dep, chi, DA, g, line, p, o, mang, V };
 
 if (require.main === module) (async () => {
   const fs = require('fs'), path = require('path'), { chromium } = require('playwright');
