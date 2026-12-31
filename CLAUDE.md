@@ -14,7 +14,8 @@ Lệnh: `/tim-ngach [chủ đề]`, `/lam-video [ý tưởng]`.
 ## Cấu trúc
 - `nghien-cuu/`: `ngach.md` (ngách đang chọn), `bai-hoc.md` (bài học từ số liệu)
 - `tap/NNN-ten/`: mỗi video một thư mục: `canh.json`, `hinh/c1.png`..., `am-thanh/01.mp3`..., `video.mp4`, `thumbnail.png`, `dang.md`
-- `cong-cu/nhan_vat.js` (bộ nhân vật, chủ kênh đã duyệt), `cong-cu/hoat_hinh.js` (dựng cảnh hoạt hình), `cong-cu/dung_video.py`, `cong-cu/youtube.py`
+- Kiểu hình đang dùng: anime. `nghien-cuu/anime/` (nhân vật mẫu đã duyệt), `cong-cu/anh.py` (vẽ ảnh), `cong-cu/phim.py` (ghép phim), `cong-cu/giong.py` (giọng đọc), `cong-cu/tieng.py` (ghép tiếng)
+- Kiểu cũ: `cong-cu/nhan_vat.js` (bộ nhân vật, chủ kênh đã duyệt), `cong-cu/hoat_hinh.js` (dựng cảnh hoạt hình), `cong-cu/dung_video.py`, `cong-cu/youtube.py`
 
 ## Quy tắc chung
 - Chủ kênh duyệt 2 lần mỗi video: chọn ý tưởng, xem video trước khi đăng. Không tự đăng.
