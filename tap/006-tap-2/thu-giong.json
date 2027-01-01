@@ -1,0 +1,290 @@
+{
+ "ma": "thu-giong",
+ "ngay": "THỬ GIỌNG",
+ "chuyen_muc": "",
+ "giong": "",
+ "nguon": [],
+ "kieu_hinh": "tinh_bo",
+ "nhac_to": 0,
+ "canh": [
+  {
+   "mau": "vui",
+   "loi": "Tui hổng có nhiều chuyện nha, nhưng mà chuyện này phải nhiều!",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "BÀ SÁU: SỐ 1",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "sau",
+   "cao": 0.9
+  },
+  {
+   "mau": "vui",
+   "loi": "Tui hổng có nhiều chuyện nha, nhưng mà chuyện này phải nhiều!",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "BÀ SÁU: SỐ 2",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "sau"
+  },
+  {
+   "mau": "vui",
+   "loi": "Tui hổng có nhiều chuyện nha, nhưng mà chuyện này phải nhiều!",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "BÀ SÁU: SỐ 3",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "sau"
+  },
+  {
+   "mau": "vui",
+   "loi": "Trời đất ơi, thiệt hả? Chắc là vợ Tây rồi!",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "CÔ NĂM: SỐ 1",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "nam",
+   "cao": 1.05
+  },
+  {
+   "mau": "vui",
+   "loi": "Trời đất ơi, thiệt hả? Chắc là vợ Tây rồi!",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "CÔ NĂM: SỐ 2",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "nam"
+  },
+  {
+   "mau": "vui",
+   "loi": "Trời đất ơi, thiệt hả? Chắc là vợ Tây rồi!",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "CÔ NĂM: SỐ 3",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "nam"
+  },
+  {
+   "mau": "vui",
+   "loi": "Theo phân tích của tui, vợ nó sắp sinh ba!",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "CHÚ TƯ: SỐ 1",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "tu",
+   "cao": 0.86
+  },
+  {
+   "mau": "vui",
+   "loi": "Theo phân tích của tui, vợ nó sắp sinh ba!",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "CHÚ TƯ: SỐ 2",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "tu"
+  },
+  {
+   "mau": "vui",
+   "loi": "Theo phân tích của tui, vợ nó sắp sinh ba!",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "CHÚ TƯ: SỐ 3",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "tu"
+  },
+  {
+   "mau": "vui",
+   "loi": "Dạ, hổng phải vậy đâu cô chú ơi!",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "ANH TÍ: SỐ 1",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "ti",
+   "cao": 1.28
+  },
+  {
+   "mau": "vui",
+   "loi": "Dạ, hổng phải vậy đâu cô chú ơi!",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "ANH TÍ: SỐ 2",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "ti"
+  },
+  {
+   "mau": "vui",
+   "loi": "Dạ, hổng phải vậy đâu cô chú ơi!",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "ANH TÍ: SỐ 3",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "ti"
+  },
+  {
+   "mau": "vui",
+   "loi": "Con biết nè! Mà có ai hỏi con đâu.",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "BÉ NA: SỐ 1",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "na",
+   "cao": 1.27
+  },
+  {
+   "mau": "vui",
+   "loi": "Con biết nè! Mà có ai hỏi con đâu.",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "BÉ NA: SỐ 2",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "na"
+  },
+  {
+   "mau": "vui",
+   "loi": "Con biết nè! Mà có ai hỏi con đâu.",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "BÉ NA: SỐ 3",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "na"
+  },
+  {
+   "mau": "vui",
+   "loi": "Thằng Tí lấy cái cây! Lấy cái cây!",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "CON VẸT: SỐ 1",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "vet",
+   "cao": 1.7,
+   "loc": "tremolo=f=22:d=0.35"
+  },
+  {
+   "mau": "vui",
+   "loi": "Thằng Tí lấy cái cây! Lấy cái cây!",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "CON VẸT: SỐ 2",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "vet",
+   "loc": "tremolo=f=22:d=0.35"
+  },
+  {
+   "mau": "vui",
+   "loi": "Thằng Tí lấy cái cây! Lấy cái cây!",
+   "nghi": 0.75,
+   "dan": [
+    {
+     "t": "CON VẸT: SỐ 3",
+     "tai": 0,
+     "mau": "do",
+     "co": 104,
+     "y": -20
+    }
+   ],
+   "hinh": "vet",
+   "loc": "tremolo=f=22:d=0.35"
+  }
+ ]
+}
