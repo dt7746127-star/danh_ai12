@@ -110,6 +110,7 @@ def moc(c, q):                      # giây trong cảnh của cụm chữ q
 for i, c in enumerate(K):
     b = c['bd']; q = c['cum']
     for x in c.get('am', []): ten, luc, lech, to = (x+[0, 1])[:4] if len(x) < 4 else x; dat(fx, b+moc(c, luc)+lech, to*1.8*am(ten))      # ["boing", "ráng chịu", lệch giây, độ to]
+    if T.get('kieu_hinh') == 'tinh_bo' and c['mau'] == 'vui': continue
     if i and T.get('kich') and c['mau'] in ('vui', 'ket'):       # clip hoạt hình: không quét logo, chỉ một tiếng lướt nhẹ
         dat(fx, b-.1, .55*vut(.22))
         if c['mau'] == 'ket': dat(fx, c['bam'], bam()); dat(fx, c['bam']+.09, chuong())
@@ -117,6 +118,9 @@ for i, c in enumerate(K):
 e = np.sqrt(np.convolve(v**2, np.ones(4800)/4800, 'same')); nen = 1-.62*np.clip(e/.05, 0, 1)
 nen = np.convolve(nen, np.ones(7200)/7200, 'same'); mo = np.minimum(1, (T['dai']-np.arange(N)/SR)/.4)
 duc = 1-.55*np.convolve(np.clip(e/.05, 0, 1), np.ones(3600)/3600, 'same')     # có tiếng nói thì hiệu ứng tự nhỏ lại, chỗ nghỉ mới bung hết
+for c in K:                         # "lang": tắt hẳn nhạc từ lúc dứt lời tới hết cảnh, chừa chỗ cho khoảng im
+    if c.get('lang'): nen[int((c['tu'][-1]['bd']+c['bd']+.3)*SR):int(c['kt']*SR)] = 0
+nen = np.convolve(nen, np.ones(2400)/2400, 'same')*T.get('nhac_to', 1)
 mix = v + (m*.42*nen + fx*.55*duc)*mo; mix *= .8/np.abs(mix).max(); sf.write(d/'tron.wav', mix, SR)
 sh('ffmpeg', '-v', 'error', '-y', '-i', d/'tron.wav', '-af', f'loudnorm=I=-14:TP=-1.5:LRA=9,aresample={SR}', '-c:a', 'aac', '-b:a', '192k', d/'tieng.m4a')
 if a.anh: sh('node', O/'quay.mjs', d, FPS, a.anh); sys.exit()

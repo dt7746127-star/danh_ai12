@@ -1,0 +1,140 @@
+{
+ "ma": "thu-tinh-bo",
+ "ngay": "TẬP 2",
+ "chuyen_muc": "XÓM NHIỀU CHUYỆN",
+ "giong": "Kim Thanh",
+ "nguon": [],
+ "canh": [
+  {
+   "mau": "vui",
+   "loi": "Năm ơi, thằng Tí sắp có vợ rồi đó.",
+   "nghi": 0.5,
+   "giong": "Kim Thanh",
+   "cao": 0.9
+  },
+  {
+   "mau": "vui",
+   "loi": "Trời đất ơi, thiệt hả?",
+   "nghi": 1.7,
+   "giong": "Mỹ Duyên",
+   "cao": 1.05,
+   "am": [
+    [
+     "bop",
+     "thiệt hả",
+     1.05,
+     1.3
+    ]
+   ],
+   "lang": 1
+  },
+  {
+   "mau": "vui",
+   "loi": "Mà nó giấu kỹ lắm nghen.",
+   "nghi": 0.5,
+   "giong": "Kim Thanh",
+   "cao": 0.9
+  },
+  {
+   "mau": "vui",
+   "loi": "Giấu kỹ vậy, chắc là vợ Tây rồi.",
+   "nghi": 0.9,
+   "giong": "Mỹ Duyên",
+   "cao": 1.05
+  },
+  {
+   "mau": "vui",
+   "loi": "Ủa, sao bây biết hay vậy?",
+   "nghi": 0.5,
+   "giong": "Kim Thanh",
+   "cao": 0.9,
+   "am": [
+    [
+     "dung",
+     "hay",
+     -0.02,
+     0.8
+    ]
+   ]
+  },
+  {
+   "mau": "vui",
+   "loi": "Dạ, em đoán đại đó chị.",
+   "nghi": 1.5,
+   "giong": "Mỹ Duyên",
+   "cao": 1.05,
+   "am": [
+    [
+     "de-keu",
+     "chị",
+     0.5,
+     1
+    ]
+   ],
+   "lang": 1
+  },
+  {
+   "mau": "vui",
+   "loi": "Con biết em đó là ai nè.",
+   "nghi": 0.2,
+   "giong": "Thục Đoan",
+   "cao": 1.27
+  },
+  {
+   "mau": "vui",
+   "loi": "Con nít ăn kẹo đi!",
+   "nghi": 1.7,
+   "giong": "Kim Thanh",
+   "cao": 0.9,
+   "am": [
+    [
+     "bop",
+     "đi",
+     0,
+     1.2
+    ],
+    [
+     "de-keu",
+     "đi",
+     0.75,
+     1
+    ]
+   ],
+   "lang": 1
+  },
+  {
+   "mau": "vui",
+   "loi": "Thằng Tí lấy cái cây! Lấy cái cây!",
+   "nghi": 0.5,
+   "giong": "Thái Sơn",
+   "cao": 1.7,
+   "am": [
+    [
+     "boing",
+     0.02,
+     0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "mau": "vui",
+   "loi": "Ủa, mà cây gì vậy Năm?",
+   "nghi": 1.8,
+   "giong": "Kim Thanh",
+   "cao": 0.9,
+   "am": [
+    [
+     "de-keu",
+     "Năm",
+     0.5,
+     1
+    ]
+   ],
+   "lang": 1
+  }
+ ],
+ "kieu_hinh": "tinh_bo",
+ "nhac": 92,
+ "nhac_to": 0.45
+}
